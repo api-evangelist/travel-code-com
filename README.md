@@ -1,4 +1,4 @@
-# travel-code-com
+# Travel Code
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,97 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-travel-code-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://travel-code.com/
+Travel Code provides a corporate travel booking and management platform that streamlines business trips, expense tracking, and itinerary coordination for teams of all sizes. Founded in 2020 to address broken corporate travel software, the company now serves over 50,000 travelers across 190 countries with AI‑enhanced tools, 24/7 concierge support, and flexible settlement terms. Its all‑in‑one solution includes booking of flights, hotels, private jets, yachts, and charter services, plus real‑time accruals and policy enforcement at booking.
+
+**Areas:** Company · Travel · Booking · Management · API
+
+## Travel Code on APIs.io
+
+Everything profiled for Travel Code is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/travel-code-com/](https://apis.io/providers/travel-code-com/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Travel Code Authentication](https://apis.io/security/travel-code-com/travel-code-com-authentication/)
+- [Travel Code Domain Security](https://apis.io/security/travel-code-com/travel-code-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Travel Code Plans Pricing](https://apis.io/plans/travel-code-com/travel-code-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://travel-code.com/)
+- [Getting started](https://travel-code.com/news/corporate-travel-department-ctd-structure-roles-setup-guide)
+- [API reference](https://apidocs.travel-code.com/)
+- [Pricing](https://travel-code.com/pricing)
+- [Support](https://help.travel-code.com/)
+- [Changelog](https://travel-code.com/changelog)
+- [Trust centre](https://trust.travel-code.com)
+- [Terms of service](https://travel-code.com/terms)
+- [Privacy policy](https://travel-code.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 31.6** — thin · rubric 0.28.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 50.0 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 65.5 |
+
+**Agent readiness 21.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/travel-code-com/](https://apis.io/providers/travel-code-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Travel Code: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/travel-code-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
